@@ -1,0 +1,7 @@
+bookingId,userId,userName,userEmail,movieId,movieTitle,showId,showTime,ticketType,seats,totalAmount,couponCode,status
+B101,U1,AMAN,amansingh123@gmail.com,M1,Interstellar,S1,10:00 AM,REGULAR,A3,150.00,NONE,CONFIRMED
+B102,U1,Aman,amansinghania@gmail.com,M3,3 Idiots,S1,01:00 PM,REGULAR,B3,150.00,NONE,CONFIRMED
+B103,U1,Pratik,pratik123@gmail.com,M3,3 Idiots,S1,01:00 PM,REGULAR,A4,150.00,NONE,CONFIRMED
+B104,U1,Pratik,pratik123@gmail.com,M1,Interstellar,S1,10:00 AM,REGULAR,A1,150.00,NONE,CONFIRMED
+B105,U1,Pratik,pratik123@gmail.com,M1,Interstellar,S1,10:00 AM,PREMIUM,B2,250.00,NONE,CONFIRMED
+B106,U1,Pratik,pratik123@gmail.com,M1,Interstellar,S1,10:00 AM,PREMIUM,A4,250.00,NONE,CONFIRMED

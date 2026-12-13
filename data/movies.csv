@@ -1,0 +1,5 @@
+movieId,title,genre,durationMinutes,shows
+M1,Interstellar,Sci-Fi,169,S1|10:00 AM;S2|02:30 PM;S3|07:00 PM
+M2,Inception,Action/Sci-Fi,148,S1|11:15 AM;S2|04:00 PM
+M3,3 Idiots,Comedy/Drama,170,S1|01:00 PM;S2|06:30 PM
+M4,Eetha,Biography,240,S1|10:00 AM;S2|06:00 PM
